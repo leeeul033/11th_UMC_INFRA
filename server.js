@@ -29,7 +29,7 @@ const httpDuration = new Histogram({
 });
 
 // Week 2: simulated workload and bounded request queue
-const WORK_CONCURRENCY = 10;
+const WORK_CONCURRENCY = 20;
 const WORK_DURATION_MS = 40;
 const MAX_QUEUE = 384;
 
